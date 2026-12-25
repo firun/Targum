@@ -1,0 +1,36 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ru.firun.targum'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'ru.firun.targum'
+        minSdk 28
+        targetSdk 33
+        versionCode 4
+        versionName '0.4'
+    }
+    // Same key as the prebuilt APK, so your own builds install over it.
+    signingConfigs {
+        personal {
+            storeFile file('../tools/debug.keystore')
+            storePassword 'android'
+            keyAlias 'targum'
+            keyPassword 'android'
+        }
+    }
+    buildTypes {
+        debug { signingConfig signingConfigs.personal }
+        release { signingConfig signingConfigs.personal }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'com.google.mlkit:translate:17.0.3'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+}

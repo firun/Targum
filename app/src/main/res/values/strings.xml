@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Targum</string>
+    <string name="service_description">Reads Hebrew text on the screen and draws the English translation over it. With a Google Cloud key saved, Hebrew text is sent to Google Cloud Translation when you tap the button, or automatically in the apps where you turn live mode on. Without a key, text is translated on this phone.</string>
+</resources>

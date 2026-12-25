@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+# Signing keys stay off GitHub; keep a backup elsewhere
+*.keystore
+*.jks
